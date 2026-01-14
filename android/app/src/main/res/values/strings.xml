@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EcasierJudiciaire</string>
+    <string name="title_activity_main">EcasierJudiciaire</string>
+    <string name="package_name">com.example.ecasier</string>
+    <string name="custom_url_scheme">com.example.ecasier</string>
+</resources>
