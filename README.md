@@ -216,13 +216,6 @@ android/app/build/outputs/apk/release/app-release.apk
 3. Pousser vers la branche (git push origin feature/AmazingFeature)
 4. Créer une Pull Request
 
-## Licences
-
-Ce projet utilise:
-- Composants shadcn/ui sous licence MIT (voir ATTRIBUTIONS.md)
-- Photographies Unsplash sous licence Unsplash (voir ATTRIBUTIONS.md)
-
-Consulter ATTRIBUTIONS.md pour les détails complets.
 
 ## Support
 
@@ -231,21 +224,6 @@ Pour les problèmes ou questions:
 2. Consulter la documentation officielle Capacitor: https://capacitorjs.com
 3. Consulter les docs Tailwind CSS: https://tailwindcss.com
 4. Consulter les docs Radix UI: https://www.radix-ui.com
-
-## Statut du projet
-
-En développement actif. Prêt pour les déploiements debug et test sur Android.
-
-## Roadmap
-
-- Support iOS via Capacitor
-- Intégration backend API
-- Authentification utilisateur
-- Push notifications
-- Offline support
-- Tests unitaires et E2E
-- Optimisations performance
-- Analytics et monitoring
 
 ---
 
